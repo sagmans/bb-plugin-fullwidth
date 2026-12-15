@@ -3,7 +3,7 @@
 ## Supported versions
 
 Development is trunk-based on `main`. Security fixes land on `main` and ship in
-the next signed SemVer tag (`0.1.x`).
+the next signed SemVer tag.
 
 ## Report a vulnerability
 
