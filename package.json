@@ -3,6 +3,21 @@
   "version": "0.1.0",
   "private": true,
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sagmans/bb-plugin-fullwidth.git"
+  },
+  "homepage": "https://github.com/sagmans/bb-plugin-fullwidth#readme",
+  "bugs": {
+    "url": "https://github.com/sagmans/bb-plugin-fullwidth/issues"
+  },
+  "keywords": [
+    "bb",
+    "bb-plugin",
+    "layout",
+    "fullwidth",
+    "appearance"
+  ],
   "type": "module",
   "engines": {
     "bb": ">=0.50",
@@ -18,6 +33,9 @@
     "server": "./server.ts",
     "app": "./app.tsx",
     "skills": []
+  },
+  "bbMarketplace": {
+    "category": "themes-and-appearance"
   },
   "scripts": {
     "lint": "biome check . --error-on-warnings && npm run --silent lint:sh",

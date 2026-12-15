@@ -10,8 +10,16 @@ tables.
 
 ## Install
 
+Install a versioned release directly from GitHub with bb:
+
 ```sh
-npm ci
+bb plugin install git:https://github.com/sagmans/bb-plugin-fullwidth.git@^0.1.0
+```
+
+Or build and install from a local clone for development:
+
+```sh
+npm ci --ignore-scripts
 npm run build
 bb plugin install "$PWD" --yes
 ```

@@ -2,7 +2,8 @@
 
 ## Supported versions
 
-Only the latest commit on `main` gets security fixes.
+Development is trunk-based on `main`. Security fixes land on `main` and ship in
+the next signed SemVer tag (`0.1.x`).
 
 ## Report a vulnerability
 
